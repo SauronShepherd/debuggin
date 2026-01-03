@@ -27,7 +27,6 @@ def test_3(spark):
 # Run the test with OpenJ9 heap dump on DateTimeParseException
 execute_test(
     test_3,
-    #"-Xdump:heap:events=throw,filter=java/time/format/DateTimeParseException,opts=SYSTHROW",
     "-Xdump:heap:events=throw,filter=java/time/format/DateTimeParseException,opts=SYSTHROW",
     {"spark.sql.ansi.enabled": "false"}
 )
